@@ -12,6 +12,3 @@
 
     wsDest.Columns("AB:AV").AutoFit
 
-## 이벤트 정상 자동 실행 확인
-
-    ?Application.EnableEvents   --> True 일 경우 정상 작동 중   /    False 일 경우 정상 실행 중 아님
